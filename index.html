@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Evaluasi Dukcapil</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="container py-5">
+
+        <!-- Judul -->
+        <h1 class="text-center mb-5">
+            Evaluasi Dukcapil
+        </h1>
+
+        <!-- Progress Section -->
+        <div id="progressBar" class="mb-4">
+
+        </div>
+
+        <!-- Semua pertanyaan akan muncul di sini -->
+        <div id="surveyContainer">
+
+        </div>
+
+        <!-- Tombol Navigasi -->
+        <div class="d-flex justify-content-between mt-4">
+
+            <button id="prevBtn"
+                class="btn btn-secondary">
+                Previous
+            </button>
+
+            <button id="nextBtn"
+                class="btn btn-primary">
+                Next
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- Javascript -->
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<script src="js/data.js"></script>
+<script src="js/supabase.js"></script>
+<script src="js/script.js"></script>
+</body>
+
+</html>
